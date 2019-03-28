@@ -1,0 +1,1 @@
+This is the documentation for the simulation part of the WARR Rover. Every package in the repo has its own wiki entry. They are separated into Localization, Navigation and Utility.
