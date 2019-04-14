@@ -11,7 +11,7 @@ the rover subsystems, which correspond to the GitHub repositories, in seperate f
 ##
 Please [set up your Catkin workspace](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup) on a Ubuntu computer or virtual machine, if you haven't already done so. Make sure that the `rover_sim` and `Rover_II` repositories are present. Pull in the latest changes by navigating to each repository inside the src folder, and from there running `git pull`
 ##
-All changes we make during this tutorial are inside `rover_sim`, so please navigate there. As of 2019-03-31, you will see the following folder structure:
+All changes we make during this tutorial are inside `rover_sim`, so please navigate there. As of 2019-04-14, you will see the following folder structure:
 ```
 rover_sim
 L CMakeLists.txt  # required for ROS/Catkin
@@ -38,10 +38,11 @@ L scripts                    # (python) scripts to generate various objects we n
                                   # of a given heightmap 
   L generate_single_landmark.py   # called by generate_landmarks, creates a single model, e.g. L4
 
-  L generate_names.py     # you will edit this script to create a model
+  L generate_names.py     # you will run this script to create a model
                           # with a texture of your name in models/names/
                           # which will then be included in the simulation
 
+  L generate_gazebo_model.py      # creates the Gazebo-importable model, used by generate_names and single_landmark
   L generate_random_heightmap.py    # heightmap mesh model (for the rover to drive on) from random noise
   L generate_heightmap.py           # heightmap mesh model from raw data like the one provided by the ERC
 
@@ -52,9 +53,15 @@ L resources                  # files used by the generating scripts, e.g.
                                # the script copies this to models/landmarks/L*, and changes it to 
                                # reference the correct texture
 
-L worlds                    # gazebo world-sdf-files, specifies which models to spawn in
-  L erc2018.world           # the world we currently use
-                            # you will add your name model in here to be included in the credits
+L worlds         # different worlds we can test our rover in, e.g.
+  L erc2018           # the standard world with terrain information from last years competition
+    L Landmarks.csv       # Files used to
+    L Heightmap.csv       # generate this world
+    L models           # models used only by this world
+                       # overrides models in rover_sim/models in case of name conflicts
+      L all_landmarks      # group model which puts the 12 qr-code markers at the correct positions for this world
+      L terrain            # ground with height generated according to Heightmap.csv
+    L world.world      # gazebo world-sdf-file, specifies which models are present in the simulated environment
 ```
 ##
 Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch
