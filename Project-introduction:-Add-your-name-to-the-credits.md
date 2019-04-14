@@ -29,9 +29,10 @@ L models     # common models used by several worlds, e.g.
       L model.config
       L model.sdf      # the actual model file, often referencing further files in subfolders, like
       L meshes
-          L marker4.dae        # the visual model, a cube, Collada 3D object file
-          L marker_coll.dae    # the collision model, also a cube
-
+          L mesh.dae        # the visual model, a cube, Collada 3D object file
+          L collision_mesh.dae    # the optional simplified collision model, also a cube
+      L textures
+         L texture.png   
 L providedFiles        # resources like the height map provided by the ERC competition
 L scripts                    # (python) scripts to generate various objects we need for the simulation, e.g.
   L generate_landmarks.py         # creates the 3d model of all the qr tag markers at correct positions
@@ -41,18 +42,16 @@ L scripts                    # (python) scripts to generate various objects we n
   L generate_names.py     # you will run this script to create a model
                           # with a texture of your name in models/names/
                           # which will then be included in the simulation
-
   L generate_gazebo_model.py      # creates the Gazebo-importable model, used by generate_names and single_landmark
-  L generate_random_heightmap.py    # heightmap mesh model (for the rover to drive on) from random noise
-  L generate_heightmap.py           # heightmap mesh model from raw data like the one provided by the ERC
-
+  L generate_random_heightmap.py    # heightmap csv file (for the rover to drive on) from random noise
+  L generate_terrain.py             # heightmap mesh model from csv files like the one provided by the ERC
+                                    # or the ones randomly generated
 L resources                  # files used by the generating scripts, e.g.
   L landmarks                # used by generate_landmarks and generate_single_landmark
     L marker.blend             # a Blender editable 3D model of the landmark (a textured cube)
     L marker.dae               # the same model exported to dae,
                                # the script copies this to models/landmarks/L*, and changes it to 
                                # reference the correct texture
-
 L worlds         # different worlds we can test our rover in, e.g.
   L erc2018           # the standard world with terrain information from last years competition
     L Landmarks.csv       # Files used to
