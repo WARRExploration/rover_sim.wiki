@@ -62,10 +62,10 @@ L worlds         # different worlds we can test our rover in, e.g.
       L all_landmarks      # group model which puts the 12 qr-code markers at the correct positions for this world
       L terrain            # ground with height generated according to Heightmap.csv
     L world.world      # gazebo world-sdf-file, specifies which models are present in the simulated environment
+  L Generated         # the standard world when creating a new random environment
 ```
 ##
-Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch
-`. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation with Ctrl+C.
+Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch world:=erc2018`. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation with Ctrl+C.
 ##
 Navigate to `scripts/` and open `generate_names.py` in a text editor (e.g. Visual Studio Code). At the bottom of the file you will see the names to be generated. Add your name at a suitable location, the 6-number-String specifies the pose of the name, position and rotation in the format `"x y z roll pitch yaw"`
 ##
