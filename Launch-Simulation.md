@@ -10,7 +10,10 @@ roslaunch rover_sim simulation_joy.launch
 There should be a GUI where you can change the speed (linear, angular)
 
 #### Gamepad
-Keep `A` pressed and use the left joystick to drive around. Activate Powermode by holding `B` instead of `À`
+Keep `A` pressed and use the left joystick to drive around. Activate Powermode by holding `B` instead of `A`
+
+#### Terminal
+Drive forward by pressing `i` in the terminal you used to launch the simulation. Hold `q` (10 lines) to show detailed instructions
 
 ### Troubleshooting
 #### roboticsgroup_gazebo_plugins
