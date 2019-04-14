@@ -1,5 +1,5 @@
 ### Setup
-To get the simulation you will need [this](https://github.com/WARRExploration/rover_sim) and [the main (Rover_II)](https://github.com/WARRExploration/Rover_II) repository and their dependencies. (joy, teleop_twist_joy, [~~roboticsgroup_gazebo_plugins~~](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins), urdf_tutorial).
+To get the simulation you will need [this](https://github.com/WARRExploration/rover_sim) and [the main (Rover_II)](https://github.com/WARRExploration/Rover_II) repository and their dependencies. (joy, teleop_twist_joy, teleop_twist_keyboard, [~~roboticsgroup_gazebo_plugins~~](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins), urdf_tutorial).
 
 To launch the simulation use the command
 ```
