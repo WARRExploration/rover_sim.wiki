@@ -65,7 +65,7 @@ L worlds         # different worlds we can test our rover in, e.g.
   L Generated         # the standard world when creating a new random environment
 ```
 ##
-Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch world:=erc2018`. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation with Ctrl+C.
+Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch world:=erc2018`. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation by pressing `Ctrl+C` twice.
 ##
 Navigate to `scripts/` and open `generate_names.py` in a text editor (e.g. Visual Studio Code). At the bottom of the file you will see the names to be generated. Add your name at a suitable location, the 6-number-String specifies the pose of the name, position and rotation in the format `"x y z roll pitch yaw"`
 ##
