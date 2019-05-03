@@ -1,3 +1,5 @@
+**To get more information about one of the scripts call it with the `--help` flag.**
+
 # from existing files 
 Create folder named after the world and copy all the provided files into that folder.
 
