@@ -1,10 +1,18 @@
-### Setup
+# Setup
 To get the simulation you will need [this](https://github.com/WARRExploration/rover_sim) and [the main (Rover_II)](https://github.com/WARRExploration/Rover_II) repository and their dependencies. (joy, teleop_twist_joy, teleop_twist_keyboard, [~~roboticsgroup_gazebo_plugins~~](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins), urdf_tutorial).
 
 To launch the simulation use the command
 ```
 roslaunch rover_sim simulation_joy.launch
 ```
+
+### change world
+To use another world in the simulation you will have to have a built world `<world_name>` in the `worlds` folder.
+You can start the simulation by adding the world parameter in the commandline
+```
+roslaunch rover_sim simulation_joy.launch world:=<world_name>
+```
+
 ### Control
 #### GUI
 There should be a GUI where you can change the speed (linear, angular)
