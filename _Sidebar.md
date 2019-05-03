@@ -1,4 +1,4 @@
-## [Home](https://github.com/WARRExploration/rover_automation/wiki)
+## [Home](https://github.com/WARRExploration/rover_sim/wiki)
 * [Launch Simulation](https://github.com/WARRExploration/rover_sim/wiki/Launch-Simulation)
 * [Project Introduction](https://github.com/WARRExploration/rover_sim/wiki/Project-introduction:-Add-your-name-to-the-credits)
 * [Generate new World](https://github.com/WARRExploration/rover_sim/wiki/Generate-new-World)
