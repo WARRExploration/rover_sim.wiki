@@ -12,6 +12,7 @@ You can start the simulation by adding the world parameter in the commandline
 ```
 roslaunch rover_sim simulation_joy.launch world:=<world_name>
 ```
+[More information on how to create a new world.](https://github.com/WARRExploration/rover_sim/wiki/Generate-new-World)
 
 ### Control
 #### GUI
