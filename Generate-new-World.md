@@ -12,6 +12,9 @@ worlds
 ```
 call script `rosrun rover_sim build_world.py /path/to/world`
 
+# rebuild world
+recall script `rosrun rover_sim build_world.py /path/to/world`
+changes you made in world.world will not be overwritten (like adding additional models, turning of shadows)
 
 # random
 TODO
