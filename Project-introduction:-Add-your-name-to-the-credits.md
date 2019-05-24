@@ -9,7 +9,7 @@ On our rover and on our personal development computers, we are working inside a 
 the rover subsystems, which correspond to the GitHub repositories, in seperate folders inside the src directory, e.g. `workspace/src/rover_sim`. These folders act as ROS packages, so we can use the ROS command `roslaunch` to start the simulation or other subsystems. This wiki contains helpful links and more information if you want to understand further how all these programs work together.
 
 ##
-Please [set up your Catkin workspace](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup) on a Ubuntu computer or virtual machine, if you haven't already done so. Make sure that the `rover_sim` and `Rover_II` repositories are present. Pull in the latest changes by navigating to each repository inside the src folder, and from there running `git pull`
+Please [set up your Catkin workspace](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup) on a Ubuntu computer or virtual machine, if you haven't already done so. Make sure that the [`rover_sim`](https://github.com/WARRExploration/rover_sim) and [`Rover_II`](https://github.com/WARRExploration/Rover_II) repositories are present. Pull in the latest changes by navigating to each repository inside the `src` folder, and from there running `git pull`
 ##
 All changes we make during this tutorial are inside `rover_sim`, so please navigate there. As of 2019-04-14, you will see the following folder structure:
 ```
@@ -66,7 +66,7 @@ L worlds         # different worlds we can test our rover in, e.g.
 ##
 Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch world:=erc2018`. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation by pressing `Ctrl+C` twice.
 ##
-Navigate to `scripts/` and run `generate_names.py` in a terminal (You can inspect the script in a text editor e.g. Visual Studio Code). List the available options by running `./generate_names.py --help`, and create a model with your name. Check that the model is generated at `models/names/YourName`
+Use the `scripts/generate_name.py` by running `rosrun rover_sim generate_name.py` in a terminal (You can inspect the script in a text editor e.g. Visual Studio Code). List the available options by running `rosrun rover_sim generate_names.py --help`, and create a model with your name. Check that the model is generated at `models/names/YourName`
 ##
 Open `models/names/all_names/model.sdf` in a text editor to see the name models to be included in each world. Add your name at a suitable location, the 6-number-String specifies the pose of the name, position and rotation in the format `x y z roll pitch yaw`
 ##
