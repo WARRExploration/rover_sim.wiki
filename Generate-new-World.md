@@ -25,6 +25,6 @@ create the above folder-structure and files with the help of `rosrun rover_sim g
 manually create the Landmarks and Waypoints or use one of the templates.
 
 # fixing landmarks
-landmarks might be partially submerged or float above the ground due to corrupted *.csv files. To fix a broken provided file or adapt landmarks to randomly created terrains, call `rosrun rover_sim fix_landmark_heights.py'. This will snap the landmarks to the ground according to the given heightmap.
+landmarks might be partially submerged or float above the ground due to corrupted *.csv files. To fix a broken provided file or adapt landmarks to randomly created terrains, call `rosrun rover_sim fix_landmark_heights.py' . This will snap the landmarks to the ground according to the given heightmap.
 
-usage: fix_landmark_heights.py [-h] [-m HEIGHTMAP] [-l LANDMARKS] [-o OUTPUT] [-s OFFSET]
+usage: 'fix_landmark_heights.py [-h] [-m heightmap] [-l landmarks] [-o output] [-s offset]'
