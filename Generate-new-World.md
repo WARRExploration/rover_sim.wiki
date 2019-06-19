@@ -16,7 +16,8 @@ call script `rosrun rover_sim build_world.py /path/to/world`
 
 # rebuild world
 recall script `rosrun rover_sim build_world.py /path/to/world`
-changes you made in world.world will not be overwritten (like adding additional models, turning of shadows)
+
+changes you made in `world.world` will not be overwritten (like adding additional models, turning of shadows)
 
 # random
 create the above folder-structure and files with the help of `rosrun rover_sim generate_random_heightmap.py` and manually creating the Landmarks and Waypoints or using one of the templates.
