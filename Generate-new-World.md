@@ -30,5 +30,3 @@ Landmarks might be partially submerged or float above the ground due to corrupte
 `rosrun rover_sim fix_landmark_heights.py` 
 
 This will snap the landmarks to the ground according to the given heightmap.
-
-**Usage:** `fix_landmark_heights.py [-h] [-m heightmap] [-l landmarks] [-o output] [-s offset]`
